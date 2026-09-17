@@ -11,7 +11,7 @@ An Advanced Excel Dashboard project analyzing global video game sales across dif
 ## Files Included
 - `Video_Game_Sales_Dashboard.xlsx` - Full interactive Excel dashboard
 - `Excel_Project_Report.docx` - Detailed project report
-- `Dashboard Screenshots` - Visual examples of insights
+- `Dashboard Screenshots` - Visual examples of dashboard insights
 
 ## Tools Used
 - Microsoft Excel (Advanced Features)
